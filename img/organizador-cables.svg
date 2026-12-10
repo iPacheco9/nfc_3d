@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Organizador de cables">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#17192b"/>
+    </linearGradient>
+    <radialGradient id="glow3" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg3)"/>
+  <g opacity="0.12" stroke="#fb923c" stroke-width="1">
+    <path d="M0 80 H640 M0 160 H640 M0 240 H640 M0 320 H640 M128 0 V400 M256 0 V400 M384 0 V400 M512 0 V400"/>
+  </g>
+  <rect width="640" height="400" fill="url(#glow3)"/>
+  <!-- Cables passing through -->
+  <g fill="none" stroke-width="8" stroke-linecap="round">
+    <path d="M242 92 V298" stroke="#38bdf8"/>
+    <path d="M320 82 V304" stroke="#f97316"/>
+    <path d="M398 92 V298" stroke="#a78bfa"/>
+  </g>
+  <!-- 3D Printed Cable Organizer Base -->
+  <rect x="190" y="168" width="260" height="72" rx="18" fill="#1e293b" stroke="#fb923c" stroke-width="3"/>
+  <!-- Clip slots -->
+  <g fill="#0f172a" stroke="#fb923c" stroke-width="2.5">
+    <circle cx="242" cy="204" r="17"/>
+    <circle cx="320" cy="204" r="17"/>
+    <circle cx="398" cy="204" r="17"/>
+  </g>
+  <g fill="#0f172a">
+    <rect x="234" y="164" width="16" height="24"/>
+    <rect x="312" y="164" width="16" height="24"/>
+    <rect x="390" y="164" width="16" height="24"/>
+  </g>
+  <!-- Cable highlights in slots -->
+  <circle cx="242" cy="204" r="8" fill="#38bdf8"/>
+  <circle cx="320" cy="204" r="8" fill="#f97316"/>
+  <circle cx="398" cy="204" r="8" fill="#a78bfa"/>
+  <text x="320" y="348" text-anchor="middle" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="14" letter-spacing="2">FOTO DE REFERENCIA · /IMG</text>
+</svg>

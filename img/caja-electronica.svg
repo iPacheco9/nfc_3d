@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Caja para electrónica">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#111d30"/>
+    </linearGradient>
+    <radialGradient id="glow6" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg6)"/>
+  <g opacity="0.12" stroke="#38bdf8" stroke-width="1">
+    <path d="M0 80 H640 M0 160 H640 M0 240 H640 M0 320 H640 M128 0 V400 M256 0 V400 M384 0 V400 M512 0 V400"/>
+  </g>
+  <rect width="640" height="400" fill="url(#glow6)"/>
+  <!-- Isometric enclosure -->
+  <polygon points="196,170 320,108 444,170 320,232" fill="#24344d" stroke="#22d3ee" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="196,170 320,232 320,292 196,230" fill="#182538" stroke="#22d3ee" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="444,170 320,232 320,292 444,230" fill="#121d2e" stroke="#22d3ee" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Ventilation slots on top -->
+  <g stroke="#38bdf8" stroke-width="4" stroke-linecap="round" opacity="0.85">
+    <line x1="276" y1="158" x2="314" y2="139"/>
+    <line x1="292" y1="168" x2="330" y2="149"/>
+    <line x1="308" y1="178" x2="346" y2="159"/>
+    <line x1="324" y1="188" x2="362" y2="169"/>
+  </g>
+  <!-- USB / port cutout on side -->
+  <polygon points="366,232 400,215 400,233 366,250" fill="#0f172a" stroke="#f97316" stroke-width="2.5"/>
+  <!-- Corner screws -->
+  <circle cx="222" cy="170" r="4" fill="#94a3b8"/>
+  <circle cx="320" cy="122" r="4" fill="#94a3b8"/>
+  <circle cx="418" cy="170" r="4" fill="#94a3b8"/>
+  <circle cx="320" cy="218" r="4" fill="#94a3b8"/>
+  <text x="320" y="348" text-anchor="middle" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="14" letter-spacing="2">FOTO DE REFERENCIA · /IMG</text>
+</svg>

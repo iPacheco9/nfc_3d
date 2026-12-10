@@ -1,0 +1,100 @@
+/* ============================================================
+   Estilos personalizados y animaciones suaves (Mobile-First)
+   Complementa a Tailwind CSS CDN manteniendo peso mínimo.
+   ============================================================ */
+
+/* Resplandor superior sutil del encabezado */
+.hero-glow {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(34, 211, 238, 0.2) 0%,
+    rgba(249, 115, 22, 0.08) 45%,
+    rgba(9, 13, 22, 0) 75%
+  );
+}
+
+/* Cuadrícula técnica sutil inspirada en cama de impresión 3D */
+.hero-grid {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+  background-size: 36px 36px;
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.75), transparent 60%);
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.75), transparent 60%);
+}
+
+/* Animación de entrada suave para las tarjetas */
+@keyframes cardFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.model-card {
+  animation: cardFadeUp 0.35s ease-out both;
+  transition:
+    transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.22s ease,
+    box-shadow 0.22s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.model-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(34, 211, 238, 0.4);
+  box-shadow: 0 14px 32px -12px rgba(6, 182, 212, 0.22);
+}
+
+/* Retroalimentación táctil en dispositivos móviles */
+.model-card:active {
+  transform: scale(0.985);
+}
+
+/* Zoom sutil en la imagen de la tarjeta */
+.model-card-img {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.model-card:hover .model-card-img {
+  transform: scale(1.04);
+}
+
+/* Botones de filtro por material */
+.filter-btn {
+  background-color: rgba(15, 23, 42, 0.7);
+  border-color: rgba(51, 65, 85, 0.8);
+  color: #94a3b8;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.filter-btn:hover {
+  border-color: rgba(34, 211, 238, 0.45);
+  color: #e2e8f0;
+}
+
+.filter-btn.active {
+  background-color: rgba(6, 182, 212, 0.16);
+  border-color: rgba(34, 211, 238, 0.65);
+  color: #67e8f9;
+}
+
+/* Insignia de visitas con ligero efecto cristal */
+.visit-badge {
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* Respeto por usuarios con preferencia de movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+  .model-card,
+  .model-card-img,
+  #visit-dot-ping {
+    animation: none !important;
+    transition: none !important;
+  }
+}
