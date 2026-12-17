@@ -84,73 +84,78 @@ const MODELOS = [
     id: 'llavero-nfc',
     nombre: 'Llavero NFC personalizado',
     descripcion:
-      'Llavero compacto con chip NFC encapsulado y relieve personalizable con tu logotipo o enlace.',
-    // Reemplaza por tu foto real, ej: 'img/llavero-nfc.jpg'
-    imagen: 'img/llavero-nfc.svg',
+      'Llaveros multicolor con chip NFC encapsulado y relieve de tu red social, WhatsApp o enlace.',
+    imagen: 'img/llavero_nfc.jpg',
     material: 'PLA+',
     categoriaMaterial: 'PLA',
-    tiempoImpresion: '25 min',
+    tiempoImpresion: '30 min',
     destacado: 'Más pedido',
   },
   {
-    id: 'soporte-celular',
-    nombre: 'Soporte de escritorio para celular',
+    id: 'gatos-clic',
+    nombre: 'Gatitos Clicker en Taza',
     descripcion:
-      'Base estable con ángulo ergonómico para videollamadas y canal inferior para cable de carga.',
-    // Reemplaza por tu foto real, ej: 'img/soporte-celular.jpg'
-    imagen: 'img/soporte-celular.svg',
+      'Juguete clicker antiestrés multicolor con gatito en taza y pulsación táctil súper satisfactoria.',
+    imagen: 'img/gatos_clic.jpg',
     material: 'PLA',
     categoriaMaterial: 'PLA',
-    tiempoImpresion: '2 h 15 min',
-    destacado: '',
+    tiempoImpresion: '1 h 45 min',
+    destacado: 'Clicker',
   },
   {
-    id: 'organizador-cables',
-    nombre: 'Organizador de cables',
+    id: 'nombre-luz',
+    nombre: 'Letrero de Nombre con Luz',
     descripcion:
-      'Sujetador modular de 3 ranuras con agarre firme para mantener tu escritorio libre de enredos.',
-    // Reemplaza por tu foto real, ej: 'img/organizador-cables.jpg'
-    imagen: 'img/organizador-cables.svg',
-    material: 'PETG',
-    categoriaMaterial: 'PETG',
-    tiempoImpresion: '45 min',
-    destacado: '',
-  },
-  {
-    id: 'maceta-geometrica',
-    nombre: 'Maceta geométrica',
-    descripcion:
-      'Diseño low-poly minimalista con orificio de drenaje, ideal para suculentas y escritorio.',
-    // Reemplaza por tu foto real, ej: 'img/maceta-geometrica.jpg'
-    imagen: 'img/maceta-geometrica.svg',
-    material: 'PLA Mate',
+      'Caja de luz LED personalizada con tu nombre o marca en acabado bicolor ideal para escritorio.',
+    imagen: 'img/nombre_luz.jpg',
+    material: 'PLA',
     categoriaMaterial: 'PLA',
     tiempoImpresion: '3 h 30 min',
-    destacado: 'Decoración',
+    destacado: 'Personalizable',
   },
   {
-    id: 'dispensador-mecanico',
-    nombre: 'Dispensador mecánico',
+    id: 'nombres-personalizados',
+    nombre: 'Llaveros de Nombres e Iniciales',
     descripcion:
-      'Mecanismo rotatorio funcional para dosificar clips, piezas pequeñas o snacks con un giro.',
-    // Reemplaza por tu foto real, ej: 'img/dispensador-mecanico.jpg'
-    imagen: 'img/dispensador-mecanico.svg',
-    material: 'PETG',
-    categoriaMaterial: 'PETG',
-    tiempoImpresion: '4 h 10 min',
-    destacado: 'Funcional',
+      'Diseños multicolor a medida (moños, tréboles y más) personalizados con tu nombre o inicial.',
+    imagen: 'img/nombres.jpg',
+    material: 'PLA',
+    categoriaMaterial: 'PLA',
+    tiempoImpresion: '40 min',
+    destacado: 'Personalizable',
   },
   {
-    id: 'caja-electronica',
-    nombre: 'Caja para electrónica',
+    id: 'llaveros-navidad',
+    nombre: 'Llaveros Navideños',
     descripcion:
-      'Carcasa resistente con rejillas de ventilación y acceso USB para proyectos Arduino o ESP32.',
-    // Reemplaza por tu foto real, ej: 'img/caja-electronica.jpg'
-    imagen: 'img/caja-electronica.svg',
+      'Colección navideña multicolor (Santa, pingüino y muñeco de nieve) con acabado texturizado.',
+    imagen: 'img/llaveros_navidad.jpg',
+    material: 'PLA',
+    categoriaMaterial: 'PLA',
+    tiempoImpresion: '35 min',
+    destacado: 'Temporada',
+  },
+  {
+    id: 'cajitas-navidenas',
+    nombre: 'Cajita de Regalo Navideña',
+    descripcion:
+      'Cajita armable estilo traje de Santa con gorro y cinturón multicolor para dulces o regalos.',
+    imagen: 'img/cajitas_navideñas.jpg',
     material: 'PETG',
     categoriaMaterial: 'PETG',
-    tiempoImpresion: '2 h 50 min',
-    destacado: '',
+    tiempoImpresion: '1 h 20 min',
+    destacado: 'Temporada',
+  },
+  {
+    id: 'servilletero-arbol-navidad',
+    nombre: 'Servilletero Árbol de Navidad',
+    descripcion:
+      'Servilletero decorativo en forma de pino navideño con estrella y regalos para tu mesa.',
+    imagen: 'img/servilletero_arbol_navidad.jpg',
+    material: 'PETG',
+    categoriaMaterial: 'PETG',
+    tiempoImpresion: '2 h 10 min',
+    destacado: 'Temporada',
   },
 ];
 
@@ -364,14 +369,14 @@ function crearTarjetaHTML(modelo, indice) {
       style="animation-delay: ${retrasoAnimacion};"
     >
       <!-- Imagen del modelo -->
-      <div class="relative aspect-[16/10] w-full overflow-hidden bg-slate-950 border-b border-slate-800/80">
+      <div class="relative w-full h-48 overflow-hidden bg-slate-950 border-b border-slate-800/80">
         <img
-          src="${escaparHTML(modelo.imagen)}"
+          src="${escaparHTML(encodeURI(modelo.imagen))}"
           alt="${escaparHTML(modelo.nombre)}"
           loading="lazy"
           decoding="async"
           onerror="this.onerror=null;this.src='${FALLBACK_SVG_DATA_URI}';"
-          class="model-card-img h-full w-full object-cover"
+          class="model-card-img w-full h-48 object-cover object-center"
         />
         ${badgeDestacado}
       </div>
