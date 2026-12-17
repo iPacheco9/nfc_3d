@@ -157,6 +157,50 @@ const MODELOS = [
     tiempoImpresion: '2 h 10 min',
     destacado: 'Temporada',
   },
+  {
+    id: 'esfera-nombre',
+    nombre: 'Esfera Navideña con Nombre',
+    descripcion:
+      'Esfera decorativa calada con copo de nieve, estrellas y tu nombre en relieve bicolor para el árbol.',
+    imagen: 'img/esfera_nombre.jpg',
+    material: 'PLA',
+    categoriaMaterial: 'PLA',
+    tiempoImpresion: '35 min',
+    destacado: 'Personalizable',
+  },
+  {
+    id: 'arbol-con-esferas',
+    nombre: 'Set de Esferas Personalizadas para Árbol',
+    descripcion:
+      'Paquete de esferas con nombres de tu familia o equipo y copos de nieve para decorar todo tu árbol.',
+    imagen: 'img/arbol_con_esferas.jpeg',
+    material: 'PLA',
+    categoriaMaterial: 'PLA',
+    tiempoImpresion: '3 h 00 min',
+    destacado: 'Por paquete',
+  },
+  {
+    id: 'personaliza-popote',
+    nombre: 'Personalizadores para Popote',
+    descripcion:
+      'Toppers y dijes bicolor para popotes reutilizables (sombrero y bota vaquera o diseño a elegir).',
+    imagen: 'img/personaliza_popote.jpg',
+    material: 'PLA',
+    categoriaMaterial: 'PLA',
+    tiempoImpresion: '25 min',
+    destacado: 'Accesorios',
+  },
+  {
+    id: 'personalizadores-nombre',
+    nombre: 'Identificadores de Nombre 3D',
+    descripcion:
+      'Personalizadores con nombre en relieve, ideales para lápices, popotes o útiles escolares.',
+    imagen: 'img/personalizadores.jpg',
+    material: 'PLA',
+    categoriaMaterial: 'PLA',
+    tiempoImpresion: '30 min',
+    destacado: 'Personalizable',
+  },
 ];
 
 /* ============================================================
